@@ -1,0 +1,123 @@
+# Experiment configuration for MFNet RGB-T Multi-Sensor Semantic Segmentation
+dataset:
+  name: mfnet
+  num_classes: 9
+  img_height: 480
+  img_width: 640
+  class_names:
+    - unlabelled
+    - car
+    - person
+    - bike
+    - curve
+    - car_stop
+    - guardrail
+    - color_cone
+    - bump
+
+training:
+  epochs: 80
+  batch_size: 12
+  num_workers: 4
+  seed: 42
+  lr_backbone: 1.0e-4
+  lr_head: 5.0e-4
+  weight_decay: 1.0e-4
+  amp: true
+  dice_weight: 0.5
+  aux_weight: 0.2
+
+models:
+  rgb_only:
+    display_name: "RGB-Only (ResNet-34)"
+    category: "single_sensor"
+    fusion_level: "None (RGB)"
+    mod_drop_prob: 0.0
+    robust_aug: false
+
+  thermal_only:
+    display_name: "Thermal-Only (ResNet-34)"
+    category: "single_sensor"
+    fusion_level: "None (Thermal)"
+    mod_drop_prob: 0.0
+    robust_aug: false
+
+  early_fusion:
+    display_name: "Early-Fusion (4ch Concat)"
+    category: "simple_fusion"
+    fusion_level: "Data-Level"
+    mod_drop_prob: 0.0
+    robust_aug: false
+
+  late_fusion:
+    display_name: "Late-Fusion (Logits Avg)"
+    category: "simple_fusion"
+    fusion_level: "Decision-Level"
+    mod_drop_prob: 0.0
+    robust_aug: false
+
+  mfnet:
+    display_name: "MFNet (IROS 2017)"
+    category: "paper_baseline"
+    fusion_level: "Feature-Level (Lite)"
+    mod_drop_prob: 0.0
+    robust_aug: false
+    lr_head: 1.0e-3
+    epochs: 100
+
+  rtfnet:
+    display_name: "RTFNet (RA-L 2019)"
+    category: "paper_baseline"
+    fusion_level: "Feature-Level (Add)"
+    mod_drop_prob: 0.0
+    robust_aug: false
+
+  rgafnet:
+    display_name: "RGAFNet (Ours)"
+    category: "ours"
+    fusion_level: "Feature-Level (RGM+AAM)"
+    mod_drop_prob: 0.15
+    robust_aug: true
+
+  rgafnet_no_rgm:
+    display_name: "RGAFNet w/o RGM"
+    category: "ablation"
+    fusion_level: "Feature-Level (Ablation)"
+    mod_drop_prob: 0.15
+    robust_aug: true
+
+  rgafnet_no_aam:
+    display_name: "RGAFNet w/o AAM"
+    category: "ablation"
+    fusion_level: "Feature-Level (Ablation)"
+    mod_drop_prob: 0.15
+    robust_aug: true
+
+  rgafnet_no_moddrop:
+    display_name: "RGAFNet w/o ModDrop"
+    category: "ablation"
+    fusion_level: "Feature-Level (Ablation)"
+    mod_drop_prob: 0.0
+    robust_aug: false
+
+degradations:
+  missing_modality:
+    - rgb_missing
+    - thermal_missing
+  sensor_noise:
+    - rgb_lowlight_noise_low
+    - rgb_lowlight_noise_mid
+    - rgb_lowlight_noise_high
+    - thermal_noise_mid
+    - thermal_noise_high
+  desync_shift:
+    - shift_4px
+    - shift_8px
+    - shift_12px
+    - shift_16px
+  occlusion:
+    - rgb_occ_10
+    - rgb_occ_25
+    - rgb_occ_40
+    - thermal_occ_25
+    - dual_occ_20

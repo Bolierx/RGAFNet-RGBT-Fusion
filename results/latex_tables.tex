@@ -1,0 +1,81 @@
+% Auto-generated IEEE LaTeX tables from results/all_metrics.json
+
+% === Table I: Main Comparison (Overall / Day / Night) ===
+\begin{table}[t]
+\centering
+\caption{Quantitative Comparison on MFNet Test Set (Overall, Day, and Night).}
+\label{tab:main_comparison}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llccccc}
+\toprule
+Method & Fusion Level & Overall mIoU & Overall mAcc & Day mIoU & Night mIoU & Params(M) \\
+\midrule
+RGB-Only (ResNet-34) & None (RGB) & 67.63 & 75.71 & 71.17 & 63.93 & 22.59 \\
+Thermal-Only (ResNet-34) & None (Thermal) & 66.58 & 74.56 & 65.96 & 65.18 & 22.58 \\
+Early-Fusion (4ch Concat) & Data-Level & 71.50 & 80.01 & 74.44 & 68.49 & 22.59 \\
+Late-Fusion (Logits Avg) & Decision-Level & 58.50 & 67.30 & 60.04 & 55.75 & 45.17 \\
+MFNet (IROS 2017) & Feature-Level (Lite) & 62.54 & 71.54 & 64.18 & 59.93 & 0.53 \\
+RTFNet (RA-L 2019) & Feature-Level (Add) & 72.21 & 82.32 & 73.95 & 69.36 & 43.87 \\
+\textbf{RGAFNet (Ours)} & Feature-Level (RGM+AAM) & 73.72 & 82.29 & 76.00 & 70.75 & 53.59 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+% === Table II: Multi-Sensor Robustness Analysis ===
+\begin{table*}[t]
+\centering
+\caption{Quantitative Robustness Evaluation under Missing Modality, Sensor Noise, Desynchronization, and Occlusion (mIoU, \%).}
+\label{tab:robustness}
+\begin{tabular}{lccccccc}
+\toprule
+Method & Clean & RGB Miss & Th. Miss & Noise Avg & Desync Avg & Occ. Avg & Robust Mean \\
+\midrule
+RGB-Only (ResNet-34) & 67.63 & 10.27 & 67.63 & 38.78 & 67.63 & 51.72 & 49.27 \\
+Thermal-Only (ResNet-34) & 66.58 & 66.58 & 10.27 & 44.14 & 56.98 & 59.71 & 49.81 \\
+Early-Fusion (4ch Concat) & 71.50 & 19.89 & 59.35 & 36.47 & 69.05 & 58.86 & 51.00 \\
+Late-Fusion (Logits Avg) & 58.50 & 28.96 & 35.78 & 35.09 & 55.49 & 48.12 & 42.77 \\
+MFNet (IROS 2017) & 62.54 & 18.10 & 30.78 & 18.40 & 58.70 & 45.27 & 36.70 \\
+RTFNet (RA-L 2019) & 72.21 & 50.50 & 16.88 & 32.01 & 65.89 & 61.81 & 48.35 \\
+\textbf{RGAFNet (Ours)} & 73.72 & 64.14 & 69.57 & 68.82 & 69.92 & 70.08 & 68.92 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+% === Table III: Ablation Study ===
+\begin{table}[t]
+\centering
+\caption{Ablation Study of RGAFNet Components (mIoU, \%).}
+\label{tab:ablation}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+Variant & Clean & Missing & Noise & Desync & Occ. & Mean \\
+\midrule
+\textbf{RGAFNet (Ours)} & 73.72 & 66.85 & 68.82 & 69.92 & 70.08 & 68.92 \\
+RGAFNet w/o RGM & 71.53 & 63.10 & 63.44 & 67.84 & 66.13 & 65.13 \\
+RGAFNet w/o AAM & 75.86 & 69.09 & 71.33 & 72.19 & 72.32 & 71.23 \\
+RGAFNet w/o ModDrop & 74.77 & 32.11 & 50.52 & 69.96 & 65.34 & 54.48 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+% === Table IV: Efficiency Comparison ===
+\begin{table}[t]
+\centering
+\caption{Model Complexity and Inference Efficiency at 480$\times$640 Resolution.}
+\label{tab:efficiency}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+Method & Params(M) & GFLOPs & Latency(ms) & FPS & Peak VRAM(MB) \\
+\midrule
+RGB-Only (ResNet-34) & 22.59 & 75.66 & 6.12 & 163.4 & 544.4 \\
+Thermal-Only (ResNet-34) & 22.58 & 74.70 & 6.25 & 160.1 & 536.8 \\
+Early-Fusion (4ch Concat) & 22.59 & 76.14 & 6.22 & 160.7 & 548.9 \\
+Late-Fusion (Logits Avg) & 45.17 & 150.36 & 12.39 & 80.7 & 936.7 \\
+MFNet (IROS 2017) & 0.53 & 7.66 & 4.57 & 219.1 & 156.6 \\
+RTFNet (RA-L 2019) & 43.87 & 119.55 & 12.30 & 81.3 & 922.2 \\
+RGAFNet (Ours) & 53.59 & 135.60 & 24.72 & 40.5 & 1095.7 \\
+\bottomrule
+\end{tabular}}
+\end{table}

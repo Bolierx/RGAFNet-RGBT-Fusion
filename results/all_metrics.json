@@ -1,0 +1,1792 @@
+{
+  "rgb_only": {
+    "display_name": "RGB-Only (ResNet-34)",
+    "category": "single_sensor",
+    "fusion_level": "None (RGB)",
+    "img_size": [
+      480,
+      640
+    ],
+    "clean": {
+      "overall": {
+        "mIoU": 67.63,
+        "mIoU_fg": 63.86,
+        "mAcc": 75.71,
+        "pixel_acc": 97.75,
+        "per_class_iou": {
+          "unlabelled": 97.77,
+          "car": 84.35,
+          "person": 57.07,
+          "bike": 64.62,
+          "curve": 46.87,
+          "car_stop": 61.29,
+          "guardrail": 67.79,
+          "color_cone": 58.48,
+          "bump": 70.44
+        },
+        "per_class_acc": {
+          "unlabelled": 99.14,
+          "car": 91.7,
+          "person": 69.18,
+          "bike": 72.62,
+          "curve": 54.15,
+          "car_stop": 75.03,
+          "guardrail": 73.06,
+          "color_cone": 65.72,
+          "bump": 80.76
+        }
+      },
+      "day": {
+        "mIoU": 71.17,
+        "mIoU_fg": 67.82,
+        "mAcc": 79.95,
+        "pixel_acc": 97.94,
+        "per_class_iou": {
+          "unlabelled": 97.99,
+          "car": 86.74,
+          "person": 61.77,
+          "bike": 69.77,
+          "curve": 54.27,
+          "car_stop": 61.99,
+          "guardrail": 73.35,
+          "color_cone": 63.57,
+          "bump": 71.11
+        },
+        "per_class_acc": {
+          "unlabelled": 99.06,
+          "car": 93.43,
+          "person": 75.13,
+          "bike": 82.43,
+          "curve": 63.5,
+          "car_stop": 76.2,
+          "guardrail": 77.58,
+          "color_cone": 71.51,
+          "bump": 80.72
+        }
+      },
+      "night": {
+        "mIoU": 63.93,
+        "mIoU_fg": 59.73,
+        "mAcc": 71.83,
+        "pixel_acc": 97.55,
+        "per_class_iou": {
+          "unlabelled": 97.57,
+          "car": 77.51,
+          "person": 52.1,
+          "bike": 61.15,
+          "curve": 40.34,
+          "car_stop": 60.97,
+          "guardrail": 59.87,
+          "color_cone": 56.52,
+          "bump": 69.37
+        },
+        "per_class_acc": {
+          "unlabelled": 99.21,
+          "car": 86.55,
+          "person": 62.94,
+          "bike": 66.53,
+          "curve": 46.08,
+          "car_stop": 74.49,
+          "guardrail": 66.32,
+          "color_cone": 63.5,
+          "bump": 80.81
+        }
+      }
+    },
+    "degradations": {
+      "clean": {
+        "mIoU": 67.63,
+        "mAcc": 75.71
+      },
+      "rgb_missing": {
+        "mIoU": 10.27,
+        "mAcc": 11.11
+      },
+      "thermal_missing": {
+        "mIoU": 67.63,
+        "mAcc": 75.71
+      },
+      "rgb_lowlight_noise_low": {
+        "mIoU": 36.68,
+        "mAcc": 38.88
+      },
+      "rgb_lowlight_noise_mid": {
+        "mIoU": 11.67,
+        "mAcc": 12.51
+      },
+      "rgb_lowlight_noise_high": {
+        "mIoU": 10.27,
+        "mAcc": 11.11
+      },
+      "thermal_noise_mid": {
+        "mIoU": 67.63,
+        "mAcc": 75.71
+      },
+      "thermal_noise_high": {
+        "mIoU": 67.63,
+        "mAcc": 75.71
+      },
+      "shift_4px": {
+        "mIoU": 67.63,
+        "mAcc": 75.71
+      },
+      "shift_8px": {
+        "mIoU": 67.63,
+        "mAcc": 75.71
+      },
+      "shift_12px": {
+        "mIoU": 67.63,
+        "mAcc": 75.71
+      },
+      "shift_16px": {
+        "mIoU": 67.63,
+        "mAcc": 75.71
+      },
+      "rgb_occ_10": {
+        "mIoU": 61.34,
+        "mAcc": 67.64
+      },
+      "rgb_occ_25": {
+        "mIoU": 46.42,
+        "mAcc": 50.06
+      },
+      "rgb_occ_40": {
+        "mIoU": 37.4,
+        "mAcc": 39.51
+      },
+      "thermal_occ_25": {
+        "mIoU": 67.63,
+        "mAcc": 75.71
+      },
+      "dual_occ_20": {
+        "mIoU": 45.83,
+        "mAcc": 50.17
+      }
+    },
+    "group_avgs": {
+      "missing_modality": 38.95,
+      "sensor_noise": 38.78,
+      "desync_shift": 67.63,
+      "occlusion": 51.72
+    },
+    "overall_robust_avg": 49.27,
+    "efficiency": {
+      "params_M": 22.59,
+      "GFLOPs": 75.66,
+      "latency_ms": 6.12,
+      "FPS": 163.4,
+      "peak_mem_MB": 544.4
+    }
+  },
+  "thermal_only": {
+    "display_name": "Thermal-Only (ResNet-34)",
+    "category": "single_sensor",
+    "fusion_level": "None (Thermal)",
+    "img_size": [
+      480,
+      640
+    ],
+    "clean": {
+      "overall": {
+        "mIoU": 66.58,
+        "mIoU_fg": 62.69,
+        "mAcc": 74.56,
+        "pixel_acc": 97.75,
+        "per_class_iou": {
+          "unlabelled": 97.75,
+          "car": 80.77,
+          "person": 69.13,
+          "bike": 63.23,
+          "curve": 50.14,
+          "car_stop": 62.35,
+          "guardrail": 50.34,
+          "color_cone": 57.75,
+          "bump": 67.8
+        },
+        "per_class_acc": {
+          "unlabelled": 99.23,
+          "car": 86.39,
+          "person": 80.46,
+          "bike": 72.97,
+          "curve": 58.03,
+          "car_stop": 73.25,
+          "guardrail": 54.56,
+          "color_cone": 68.31,
+          "bump": 77.87
+        }
+      },
+      "day": {
+        "mIoU": 65.96,
+        "mIoU_fg": 62.03,
+        "mAcc": 73.77,
+        "pixel_acc": 97.44,
+        "per_class_iou": {
+          "unlabelled": 97.41,
+          "car": 80.8,
+          "person": 65.34,
+          "bike": 61.78,
+          "curve": 47.84,
+          "car_stop": 50.68,
+          "guardrail": 63.82,
+          "color_cone": 55.27,
+          "bump": 70.75
+        },
+        "per_class_acc": {
+          "unlabelled": 99.17,
+          "car": 85.74,
+          "person": 77.26,
+          "bike": 73.19,
+          "curve": 56.15,
+          "car_stop": 59.97,
+          "guardrail": 71.32,
+          "color_cone": 62.94,
+          "bump": 78.15
+        }
+      },
+      "night": {
+        "mIoU": 65.18,
+        "mIoU_fg": 61.07,
+        "mAcc": 73.39,
+        "pixel_acc": 98.05,
+        "per_class_iou": {
+          "unlabelled": 98.08,
+          "car": 80.68,
+          "person": 73.24,
+          "bike": 64.18,
+          "curve": 52.18,
+          "car_stop": 67.72,
+          "guardrail": 28.58,
+          "color_cone": 58.65,
+          "bump": 63.35
+        },
+        "per_class_acc": {
+          "unlabelled": 99.29,
+          "car": 88.33,
+          "person": 83.82,
+          "bike": 72.83,
+          "curve": 59.65,
+          "car_stop": 79.3,
+          "guardrail": 29.54,
+          "color_cone": 70.37,
+          "bump": 77.39
+        }
+      }
+    },
+    "degradations": {
+      "clean": {
+        "mIoU": 66.58,
+        "mAcc": 74.56
+      },
+      "rgb_missing": {
+        "mIoU": 66.58,
+        "mAcc": 74.56
+      },
+      "thermal_missing": {
+        "mIoU": 10.27,
+        "mAcc": 11.11
+      },
+      "rgb_lowlight_noise_low": {
+        "mIoU": 66.58,
+        "mAcc": 74.56
+      },
+      "rgb_lowlight_noise_mid": {
+        "mIoU": 66.58,
+        "mAcc": 74.56
+      },
+      "rgb_lowlight_noise_high": {
+        "mIoU": 66.58,
+        "mAcc": 74.56
+      },
+      "thermal_noise_mid": {
+        "mIoU": 10.69,
+        "mAcc": 11.52
+      },
+      "thermal_noise_high": {
+        "mIoU": 10.27,
+        "mAcc": 11.11
+      },
+      "shift_4px": {
+        "mIoU": 63.98,
+        "mAcc": 72.57
+      },
+      "shift_8px": {
+        "mIoU": 59.11,
+        "mAcc": 68.4
+      },
+      "shift_12px": {
+        "mIoU": 54.46,
+        "mAcc": 64.39
+      },
+      "shift_16px": {
+        "mIoU": 50.37,
+        "mAcc": 60.22
+      },
+      "rgb_occ_10": {
+        "mIoU": 66.58,
+        "mAcc": 74.56
+      },
+      "rgb_occ_25": {
+        "mIoU": 66.58,
+        "mAcc": 74.56
+      },
+      "rgb_occ_40": {
+        "mIoU": 66.58,
+        "mAcc": 74.56
+      },
+      "thermal_occ_25": {
+        "mIoU": 45.78,
+        "mAcc": 49.64
+      },
+      "dual_occ_20": {
+        "mIoU": 53.05,
+        "mAcc": 57.77
+      }
+    },
+    "group_avgs": {
+      "missing_modality": 38.42,
+      "sensor_noise": 44.14,
+      "desync_shift": 56.98,
+      "occlusion": 59.71
+    },
+    "overall_robust_avg": 49.81,
+    "efficiency": {
+      "params_M": 22.58,
+      "GFLOPs": 74.7,
+      "latency_ms": 6.25,
+      "FPS": 160.1,
+      "peak_mem_MB": 536.8
+    }
+  },
+  "early_fusion": {
+    "display_name": "Early-Fusion (4ch Concat)",
+    "category": "simple_fusion",
+    "fusion_level": "Data-Level",
+    "img_size": [
+      480,
+      640
+    ],
+    "clean": {
+      "overall": {
+        "mIoU": 71.5,
+        "mIoU_fg": 68.16,
+        "mAcc": 80.01,
+        "pixel_acc": 98.15,
+        "per_class_iou": {
+          "unlabelled": 98.19,
+          "car": 87.0,
+          "person": 70.41,
+          "bike": 66.47,
+          "curve": 53.68,
+          "car_stop": 65.27,
+          "guardrail": 68.02,
+          "color_cone": 63.3,
+          "bump": 71.14
+        },
+        "per_class_acc": {
+          "unlabelled": 99.25,
+          "car": 92.34,
+          "person": 81.08,
+          "bike": 79.56,
+          "curve": 63.32,
+          "car_stop": 74.24,
+          "guardrail": 74.06,
+          "color_cone": 74.12,
+          "bump": 82.15
+        }
+      },
+      "day": {
+        "mIoU": 74.44,
+        "mIoU_fg": 71.45,
+        "mAcc": 82.86,
+        "pixel_acc": 98.24,
+        "per_class_iou": {
+          "unlabelled": 98.3,
+          "car": 88.67,
+          "person": 69.14,
+          "bike": 68.33,
+          "curve": 58.38,
+          "car_stop": 67.27,
+          "guardrail": 75.79,
+          "color_cone": 71.28,
+          "bump": 72.76
+        },
+        "per_class_acc": {
+          "unlabelled": 99.25,
+          "car": 93.49,
+          "person": 78.69,
+          "bike": 89.15,
+          "curve": 67.51,
+          "car_stop": 74.33,
+          "guardrail": 83.57,
+          "color_cone": 78.48,
+          "bump": 81.26
+        }
+      },
+      "night": {
+        "mIoU": 68.49,
+        "mIoU_fg": 64.8,
+        "mAcc": 77.25,
+        "pixel_acc": 98.05,
+        "per_class_iou": {
+          "unlabelled": 98.08,
+          "car": 82.16,
+          "person": 71.71,
+          "bike": 65.13,
+          "curve": 49.77,
+          "car_stop": 64.39,
+          "guardrail": 56.05,
+          "color_cone": 60.5,
+          "bump": 68.67
+        },
+        "per_class_acc": {
+          "unlabelled": 99.26,
+          "car": 88.91,
+          "person": 83.6,
+          "bike": 73.6,
+          "curve": 59.71,
+          "car_stop": 74.2,
+          "guardrail": 59.87,
+          "color_cone": 72.45,
+          "bump": 83.63
+        }
+      }
+    },
+    "degradations": {
+      "clean": {
+        "mIoU": 71.5,
+        "mAcc": 80.01
+      },
+      "rgb_missing": {
+        "mIoU": 19.89,
+        "mAcc": 21.37
+      },
+      "thermal_missing": {
+        "mIoU": 59.35,
+        "mAcc": 66.47
+      },
+      "rgb_lowlight_noise_low": {
+        "mIoU": 32.38,
+        "mAcc": 34.48
+      },
+      "rgb_lowlight_noise_mid": {
+        "mIoU": 12.95,
+        "mAcc": 13.84
+      },
+      "rgb_lowlight_noise_high": {
+        "mIoU": 10.46,
+        "mAcc": 11.3
+      },
+      "thermal_noise_mid": {
+        "mIoU": 66.19,
+        "mAcc": 72.49
+      },
+      "thermal_noise_high": {
+        "mIoU": 60.36,
+        "mAcc": 65.35
+      },
+      "shift_4px": {
+        "mIoU": 70.86,
+        "mAcc": 79.6
+      },
+      "shift_8px": {
+        "mIoU": 69.54,
+        "mAcc": 78.56
+      },
+      "shift_12px": {
+        "mIoU": 68.38,
+        "mAcc": 77.44
+      },
+      "shift_16px": {
+        "mIoU": 67.4,
+        "mAcc": 76.41
+      },
+      "rgb_occ_10": {
+        "mIoU": 66.78,
+        "mAcc": 74.59
+      },
+      "rgb_occ_25": {
+        "mIoU": 56.41,
+        "mAcc": 62.62
+      },
+      "rgb_occ_40": {
+        "mIoU": 50.43,
+        "mAcc": 55.46
+      },
+      "thermal_occ_25": {
+        "mIoU": 68.03,
+        "mAcc": 75.57
+      },
+      "dual_occ_20": {
+        "mIoU": 52.67,
+        "mAcc": 58.04
+      }
+    },
+    "group_avgs": {
+      "missing_modality": 39.62,
+      "sensor_noise": 36.47,
+      "desync_shift": 69.05,
+      "occlusion": 58.86
+    },
+    "overall_robust_avg": 51.0,
+    "efficiency": {
+      "params_M": 22.59,
+      "GFLOPs": 76.14,
+      "latency_ms": 6.22,
+      "FPS": 160.7,
+      "peak_mem_MB": 548.9
+    }
+  },
+  "late_fusion": {
+    "display_name": "Late-Fusion (Logits Avg)",
+    "category": "simple_fusion",
+    "fusion_level": "Decision-Level",
+    "img_size": [
+      480,
+      640
+    ],
+    "clean": {
+      "overall": {
+        "mIoU": 58.5,
+        "mIoU_fg": 53.63,
+        "mAcc": 67.3,
+        "pixel_acc": 97.45,
+        "per_class_iou": {
+          "unlabelled": 97.45,
+          "car": 81.85,
+          "person": 66.55,
+          "bike": 63.08,
+          "curve": 39.92,
+          "car_stop": 48.68,
+          "guardrail": 22.0,
+          "color_cone": 50.06,
+          "bump": 56.93
+        },
+        "per_class_acc": {
+          "unlabelled": 99.06,
+          "car": 87.62,
+          "person": 78.39,
+          "bike": 70.64,
+          "curve": 50.82,
+          "car_stop": 66.92,
+          "guardrail": 22.93,
+          "color_cone": 61.64,
+          "bump": 67.66
+        }
+      },
+      "day": {
+        "mIoU": 60.04,
+        "mIoU_fg": 55.37,
+        "mAcc": 69.23,
+        "pixel_acc": 97.39,
+        "per_class_iou": {
+          "unlabelled": 97.38,
+          "car": 83.19,
+          "person": 65.98,
+          "bike": 65.18,
+          "curve": 39.06,
+          "car_stop": 43.47,
+          "guardrail": 35.78,
+          "color_cone": 53.22,
+          "bump": 57.11
+        },
+        "per_class_acc": {
+          "unlabelled": 99.04,
+          "car": 88.06,
+          "person": 79.1,
+          "bike": 76.85,
+          "curve": 49.71,
+          "car_stop": 61.69,
+          "guardrail": 38.3,
+          "color_cone": 64.75,
+          "bump": 65.59
+        }
+      },
+      "night": {
+        "mIoU": 55.75,
+        "mIoU_fg": 50.53,
+        "mAcc": 64.72,
+        "pixel_acc": 97.51,
+        "per_class_iou": {
+          "unlabelled": 97.53,
+          "car": 78.06,
+          "person": 67.17,
+          "bike": 61.67,
+          "curve": 40.65,
+          "car_stop": 51.16,
+          "guardrail": 0.0,
+          "color_cone": 48.87,
+          "bump": 56.66
+        },
+        "per_class_acc": {
+          "unlabelled": 99.08,
+          "car": 86.31,
+          "person": 77.65,
+          "bike": 66.79,
+          "curve": 51.79,
+          "car_stop": 69.31,
+          "guardrail": 0.0,
+          "color_cone": 60.45,
+          "bump": 71.11
+        }
+      }
+    },
+    "degradations": {
+      "clean": {
+        "mIoU": 58.5,
+        "mAcc": 67.3
+      },
+      "rgb_missing": {
+        "mIoU": 28.96,
+        "mAcc": 30.13
+      },
+      "thermal_missing": {
+        "mIoU": 35.78,
+        "mAcc": 38.13
+      },
+      "rgb_lowlight_noise_low": {
+        "mIoU": 43.5,
+        "mAcc": 46.86
+      },
+      "rgb_lowlight_noise_mid": {
+        "mIoU": 32.56,
+        "mAcc": 34.07
+      },
+      "rgb_lowlight_noise_high": {
+        "mIoU": 30.92,
+        "mAcc": 32.21
+      },
+      "thermal_noise_mid": {
+        "mIoU": 35.75,
+        "mAcc": 37.66
+      },
+      "thermal_noise_high": {
+        "mIoU": 32.74,
+        "mAcc": 34.65
+      },
+      "shift_4px": {
+        "mIoU": 57.7,
+        "mAcc": 66.64
+      },
+      "shift_8px": {
+        "mIoU": 56.24,
+        "mAcc": 65.28
+      },
+      "shift_12px": {
+        "mIoU": 54.59,
+        "mAcc": 63.58
+      },
+      "shift_16px": {
+        "mIoU": 53.42,
+        "mAcc": 62.23
+      },
+      "rgb_occ_10": {
+        "mIoU": 55.53,
+        "mAcc": 63.13
+      },
+      "rgb_occ_25": {
+        "mIoU": 48.67,
+        "mAcc": 54.52
+      },
+      "rgb_occ_40": {
+        "mIoU": 44.01,
+        "mAcc": 48.13
+      },
+      "thermal_occ_25": {
+        "mIoU": 49.78,
+        "mAcc": 55.29
+      },
+      "dual_occ_20": {
+        "mIoU": 42.61,
+        "mAcc": 46.43
+      }
+    },
+    "group_avgs": {
+      "missing_modality": 32.37,
+      "sensor_noise": 35.09,
+      "desync_shift": 55.49,
+      "occlusion": 48.12
+    },
+    "overall_robust_avg": 42.77,
+    "efficiency": {
+      "params_M": 45.17,
+      "GFLOPs": 150.36,
+      "latency_ms": 12.39,
+      "FPS": 80.7,
+      "peak_mem_MB": 936.7
+    }
+  },
+  "mfnet": {
+    "display_name": "MFNet (IROS 2017)",
+    "category": "paper_baseline",
+    "fusion_level": "Feature-Level (Lite)",
+    "img_size": [
+      480,
+      640
+    ],
+    "clean": {
+      "overall": {
+        "mIoU": 62.54,
+        "mIoU_fg": 58.19,
+        "mAcc": 71.54,
+        "pixel_acc": 97.3,
+        "per_class_iou": {
+          "unlabelled": 97.31,
+          "car": 75.33,
+          "person": 67.34,
+          "bike": 58.78,
+          "curve": 46.55,
+          "car_stop": 54.5,
+          "guardrail": 49.23,
+          "color_cone": 54.29,
+          "bump": 59.51
+        },
+        "per_class_acc": {
+          "unlabelled": 99.07,
+          "car": 81.79,
+          "person": 78.22,
+          "bike": 73.56,
+          "curve": 56.55,
+          "car_stop": 62.43,
+          "guardrail": 62.09,
+          "color_cone": 63.24,
+          "bump": 66.96
+        }
+      },
+      "day": {
+        "mIoU": 64.18,
+        "mIoU_fg": 60.05,
+        "mAcc": 74.74,
+        "pixel_acc": 97.21,
+        "per_class_iou": {
+          "unlabelled": 97.2,
+          "car": 78.84,
+          "person": 65.4,
+          "bike": 57.57,
+          "curve": 48.94,
+          "car_stop": 49.84,
+          "guardrail": 54.12,
+          "color_cone": 63.87,
+          "bump": 61.81
+        },
+        "per_class_acc": {
+          "unlabelled": 98.98,
+          "car": 84.35,
+          "person": 77.0,
+          "bike": 77.63,
+          "curve": 58.6,
+          "car_stop": 57.95,
+          "guardrail": 75.09,
+          "color_cone": 74.3,
+          "bump": 68.73
+        }
+      },
+      "night": {
+        "mIoU": 59.93,
+        "mIoU_fg": 55.24,
+        "mAcc": 67.64,
+        "pixel_acc": 97.4,
+        "per_class_iou": {
+          "unlabelled": 97.42,
+          "car": 65.45,
+          "person": 69.45,
+          "bike": 59.63,
+          "curve": 44.55,
+          "car_stop": 56.67,
+          "guardrail": 39.79,
+          "color_cone": 50.63,
+          "bump": 55.79
+        },
+        "per_class_acc": {
+          "unlabelled": 99.14,
+          "car": 74.16,
+          "person": 79.49,
+          "bike": 71.04,
+          "curve": 54.78,
+          "car_stop": 64.47,
+          "guardrail": 42.69,
+          "color_cone": 59.0,
+          "bump": 64.0
+        }
+      }
+    },
+    "degradations": {
+      "clean": {
+        "mIoU": 62.54,
+        "mAcc": 71.54
+      },
+      "rgb_missing": {
+        "mIoU": 18.1,
+        "mAcc": 19.85
+      },
+      "thermal_missing": {
+        "mIoU": 30.78,
+        "mAcc": 40.34
+      },
+      "rgb_lowlight_noise_low": {
+        "mIoU": 20.65,
+        "mAcc": 23.0
+      },
+      "rgb_lowlight_noise_mid": {
+        "mIoU": 18.72,
+        "mAcc": 20.48
+      },
+      "rgb_lowlight_noise_high": {
+        "mIoU": 20.51,
+        "mAcc": 22.56
+      },
+      "thermal_noise_mid": {
+        "mIoU": 18.2,
+        "mAcc": 19.18
+      },
+      "thermal_noise_high": {
+        "mIoU": 13.92,
+        "mAcc": 14.78
+      },
+      "shift_4px": {
+        "mIoU": 61.51,
+        "mAcc": 70.82
+      },
+      "shift_8px": {
+        "mIoU": 59.54,
+        "mAcc": 69.0
+      },
+      "shift_12px": {
+        "mIoU": 57.77,
+        "mAcc": 67.42
+      },
+      "shift_16px": {
+        "mIoU": 56.0,
+        "mAcc": 65.55
+      },
+      "rgb_occ_10": {
+        "mIoU": 57.03,
+        "mAcc": 65.69
+      },
+      "rgb_occ_25": {
+        "mIoU": 43.91,
+        "mAcc": 50.67
+      },
+      "rgb_occ_40": {
+        "mIoU": 37.59,
+        "mAcc": 43.72
+      },
+      "thermal_occ_25": {
+        "mIoU": 50.51,
+        "mAcc": 57.49
+      },
+      "dual_occ_20": {
+        "mIoU": 37.32,
+        "mAcc": 42.85
+      }
+    },
+    "group_avgs": {
+      "missing_modality": 24.44,
+      "sensor_noise": 18.4,
+      "desync_shift": 58.7,
+      "occlusion": 45.27
+    },
+    "overall_robust_avg": 36.7,
+    "efficiency": {
+      "params_M": 0.53,
+      "GFLOPs": 7.66,
+      "latency_ms": 4.57,
+      "FPS": 219.1,
+      "peak_mem_MB": 156.6
+    }
+  },
+  "rtfnet": {
+    "display_name": "RTFNet (RA-L 2019)",
+    "category": "paper_baseline",
+    "fusion_level": "Feature-Level (Add)",
+    "img_size": [
+      480,
+      640
+    ],
+    "clean": {
+      "overall": {
+        "mIoU": 72.21,
+        "mIoU_fg": 68.96,
+        "mAcc": 82.32,
+        "pixel_acc": 98.22,
+        "per_class_iou": {
+          "unlabelled": 98.24,
+          "car": 87.51,
+          "person": 72.51,
+          "bike": 68.49,
+          "curve": 58.11,
+          "car_stop": 69.86,
+          "guardrail": 61.15,
+          "color_cone": 63.75,
+          "bump": 70.28
+        },
+        "per_class_acc": {
+          "unlabelled": 99.2,
+          "car": 92.55,
+          "person": 83.98,
+          "bike": 78.29,
+          "curve": 73.45,
+          "car_stop": 79.45,
+          "guardrail": 74.1,
+          "color_cone": 74.63,
+          "bump": 85.22
+        }
+      },
+      "day": {
+        "mIoU": 73.95,
+        "mIoU_fg": 70.91,
+        "mAcc": 85.12,
+        "pixel_acc": 98.28,
+        "per_class_iou": {
+          "unlabelled": 98.28,
+          "car": 89.67,
+          "person": 71.74,
+          "bike": 72.25,
+          "curve": 58.79,
+          "car_stop": 64.43,
+          "guardrail": 66.85,
+          "color_cone": 67.96,
+          "bump": 75.59
+        },
+        "per_class_acc": {
+          "unlabelled": 99.12,
+          "car": 94.27,
+          "person": 84.35,
+          "bike": 85.29,
+          "curve": 76.43,
+          "car_stop": 73.62,
+          "guardrail": 87.78,
+          "color_cone": 79.91,
+          "bump": 85.28
+        }
+      },
+      "night": {
+        "mIoU": 69.36,
+        "mIoU_fg": 65.76,
+        "mAcc": 78.73,
+        "pixel_acc": 98.17,
+        "per_class_iou": {
+          "unlabelled": 98.2,
+          "car": 81.21,
+          "person": 73.34,
+          "bike": 66.02,
+          "curve": 57.48,
+          "car_stop": 72.35,
+          "guardrail": 50.63,
+          "color_cone": 62.12,
+          "bump": 62.9
+        },
+        "per_class_acc": {
+          "unlabelled": 99.28,
+          "car": 87.42,
+          "person": 83.58,
+          "bike": 73.94,
+          "curve": 70.88,
+          "car_stop": 82.1,
+          "guardrail": 53.68,
+          "color_cone": 72.6,
+          "bump": 85.11
+        }
+      }
+    },
+    "degradations": {
+      "clean": {
+        "mIoU": 72.21,
+        "mAcc": 82.32
+      },
+      "rgb_missing": {
+        "mIoU": 50.5,
+        "mAcc": 53.91
+      },
+      "thermal_missing": {
+        "mIoU": 16.88,
+        "mAcc": 18.94
+      },
+      "rgb_lowlight_noise_low": {
+        "mIoU": 63.07,
+        "mAcc": 68.93
+      },
+      "rgb_lowlight_noise_mid": {
+        "mIoU": 44.05,
+        "mAcc": 46.78
+      },
+      "rgb_lowlight_noise_high": {
+        "mIoU": 30.6,
+        "mAcc": 32.21
+      },
+      "thermal_noise_mid": {
+        "mIoU": 12.06,
+        "mAcc": 12.88
+      },
+      "thermal_noise_high": {
+        "mIoU": 10.28,
+        "mAcc": 11.12
+      },
+      "shift_4px": {
+        "mIoU": 70.2,
+        "mAcc": 80.37
+      },
+      "shift_8px": {
+        "mIoU": 67.39,
+        "mAcc": 77.85
+      },
+      "shift_12px": {
+        "mIoU": 64.49,
+        "mAcc": 74.97
+      },
+      "shift_16px": {
+        "mIoU": 61.48,
+        "mAcc": 72.24
+      },
+      "rgb_occ_10": {
+        "mIoU": 70.17,
+        "mAcc": 79.21
+      },
+      "rgb_occ_25": {
+        "mIoU": 66.29,
+        "mAcc": 74.65
+      },
+      "rgb_occ_40": {
+        "mIoU": 65.12,
+        "mAcc": 72.53
+      },
+      "thermal_occ_25": {
+        "mIoU": 53.87,
+        "mAcc": 59.97
+      },
+      "dual_occ_20": {
+        "mIoU": 53.58,
+        "mAcc": 58.59
+      }
+    },
+    "group_avgs": {
+      "missing_modality": 33.69,
+      "sensor_noise": 32.01,
+      "desync_shift": 65.89,
+      "occlusion": 61.81
+    },
+    "overall_robust_avg": 48.35,
+    "efficiency": {
+      "params_M": 43.87,
+      "GFLOPs": 119.55,
+      "latency_ms": 12.3,
+      "FPS": 81.3,
+      "peak_mem_MB": 922.2
+    }
+  },
+  "rgafnet": {
+    "display_name": "RGAFNet (Ours)",
+    "category": "ours",
+    "fusion_level": "Feature-Level (RGM+AAM)",
+    "img_size": [
+      480,
+      640
+    ],
+    "clean": {
+      "overall": {
+        "mIoU": 73.72,
+        "mIoU_fg": 70.63,
+        "mAcc": 82.29,
+        "pixel_acc": 98.36,
+        "per_class_iou": {
+          "unlabelled": 98.39,
+          "car": 89.58,
+          "person": 73.05,
+          "bike": 70.02,
+          "curve": 58.43,
+          "car_stop": 64.92,
+          "guardrail": 68.24,
+          "color_cone": 65.33,
+          "bump": 75.48
+        },
+        "per_class_acc": {
+          "unlabelled": 99.33,
+          "car": 93.21,
+          "person": 84.48,
+          "bike": 80.32,
+          "curve": 69.43,
+          "car_stop": 77.22,
+          "guardrail": 73.31,
+          "color_cone": 77.14,
+          "bump": 86.13
+        }
+      },
+      "day": {
+        "mIoU": 76.0,
+        "mIoU_fg": 73.19,
+        "mAcc": 85.09,
+        "pixel_acc": 98.43,
+        "per_class_iou": {
+          "unlabelled": 98.46,
+          "car": 90.78,
+          "person": 70.93,
+          "bike": 72.26,
+          "curve": 61.93,
+          "car_stop": 65.45,
+          "guardrail": 79.64,
+          "color_cone": 67.27,
+          "bump": 77.23
+        },
+        "per_class_acc": {
+          "unlabelled": 99.32,
+          "car": 93.97,
+          "person": 82.37,
+          "bike": 86.55,
+          "curve": 73.11,
+          "car_stop": 79.96,
+          "guardrail": 85.98,
+          "color_cone": 78.68,
+          "bump": 85.87
+        }
+      },
+      "night": {
+        "mIoU": 70.75,
+        "mIoU_fg": 67.3,
+        "mAcc": 79.24,
+        "pixel_acc": 98.3,
+        "per_class_iou": {
+          "unlabelled": 98.33,
+          "car": 86.1,
+          "person": 75.29,
+          "bike": 68.52,
+          "curve": 55.44,
+          "car_stop": 64.67,
+          "guardrail": 51.01,
+          "color_cone": 64.6,
+          "bump": 72.76
+        },
+        "per_class_acc": {
+          "unlabelled": 99.34,
+          "car": 90.96,
+          "person": 86.7,
+          "bike": 76.45,
+          "curve": 66.25,
+          "car_stop": 75.98,
+          "guardrail": 54.4,
+          "color_cone": 76.55,
+          "bump": 86.57
+        }
+      }
+    },
+    "degradations": {
+      "clean": {
+        "mIoU": 73.72,
+        "mAcc": 82.29
+      },
+      "rgb_missing": {
+        "mIoU": 64.14,
+        "mAcc": 73.3
+      },
+      "thermal_missing": {
+        "mIoU": 69.57,
+        "mAcc": 78.7
+      },
+      "rgb_lowlight_noise_low": {
+        "mIoU": 72.29,
+        "mAcc": 81.13
+      },
+      "rgb_lowlight_noise_mid": {
+        "mIoU": 67.4,
+        "mAcc": 75.84
+      },
+      "rgb_lowlight_noise_high": {
+        "mIoU": 63.12,
+        "mAcc": 70.79
+      },
+      "thermal_noise_mid": {
+        "mIoU": 71.69,
+        "mAcc": 79.9
+      },
+      "thermal_noise_high": {
+        "mIoU": 69.59,
+        "mAcc": 78.18
+      },
+      "shift_4px": {
+        "mIoU": 72.44,
+        "mAcc": 81.37
+      },
+      "shift_8px": {
+        "mIoU": 70.6,
+        "mAcc": 80.04
+      },
+      "shift_12px": {
+        "mIoU": 69.08,
+        "mAcc": 78.81
+      },
+      "shift_16px": {
+        "mIoU": 67.58,
+        "mAcc": 77.61
+      },
+      "rgb_occ_10": {
+        "mIoU": 72.28,
+        "mAcc": 81.01
+      },
+      "rgb_occ_25": {
+        "mIoU": 70.23,
+        "mAcc": 78.93
+      },
+      "rgb_occ_40": {
+        "mIoU": 68.64,
+        "mAcc": 77.34
+      },
+      "thermal_occ_25": {
+        "mIoU": 71.72,
+        "mAcc": 80.13
+      },
+      "dual_occ_20": {
+        "mIoU": 67.51,
+        "mAcc": 76.05
+      }
+    },
+    "group_avgs": {
+      "missing_modality": 66.85,
+      "sensor_noise": 68.82,
+      "desync_shift": 69.92,
+      "occlusion": 70.08
+    },
+    "overall_robust_avg": 68.92,
+    "efficiency": {
+      "params_M": 53.59,
+      "GFLOPs": 135.6,
+      "latency_ms": 24.72,
+      "FPS": 40.5,
+      "peak_mem_MB": 1095.7
+    }
+  },
+  "rgafnet_no_rgm": {
+    "display_name": "RGAFNet w/o RGM",
+    "category": "ablation",
+    "fusion_level": "Feature-Level (Ablation)",
+    "img_size": [
+      480,
+      640
+    ],
+    "clean": {
+      "overall": {
+        "mIoU": 71.53,
+        "mIoU_fg": 68.19,
+        "mAcc": 79.35,
+        "pixel_acc": 98.21,
+        "per_class_iou": {
+          "unlabelled": 98.22,
+          "car": 87.55,
+          "person": 72.33,
+          "bike": 67.99,
+          "curve": 56.61,
+          "car_stop": 59.27,
+          "guardrail": 63.19,
+          "color_cone": 64.71,
+          "bump": 73.87
+        },
+        "per_class_acc": {
+          "unlabelled": 99.37,
+          "car": 91.43,
+          "person": 82.46,
+          "bike": 76.77,
+          "curve": 68.39,
+          "car_stop": 65.29,
+          "guardrail": 67.31,
+          "color_cone": 80.03,
+          "bump": 83.13
+        }
+      },
+      "day": {
+        "mIoU": 74.32,
+        "mIoU_fg": 71.33,
+        "mAcc": 82.92,
+        "pixel_acc": 98.28,
+        "per_class_iou": {
+          "unlabelled": 98.3,
+          "car": 88.92,
+          "person": 71.13,
+          "bike": 72.27,
+          "curve": 59.51,
+          "car_stop": 61.96,
+          "guardrail": 74.23,
+          "color_cone": 67.49,
+          "bump": 75.1
+        },
+        "per_class_acc": {
+          "unlabelled": 99.36,
+          "car": 92.14,
+          "person": 81.67,
+          "bike": 83.31,
+          "curve": 72.56,
+          "car_stop": 70.32,
+          "guardrail": 79.04,
+          "color_cone": 83.76,
+          "bump": 84.14
+        }
+      },
+      "night": {
+        "mIoU": 68.32,
+        "mIoU_fg": 64.59,
+        "mAcc": 75.82,
+        "pixel_acc": 98.13,
+        "per_class_iou": {
+          "unlabelled": 98.14,
+          "car": 83.59,
+          "person": 73.6,
+          "bike": 65.25,
+          "curve": 54.06,
+          "car_stop": 57.99,
+          "guardrail": 46.72,
+          "color_cone": 63.64,
+          "bump": 71.85
+        },
+        "per_class_acc": {
+          "unlabelled": 99.38,
+          "car": 89.32,
+          "person": 83.29,
+          "bike": 72.71,
+          "curve": 64.8,
+          "car_stop": 63.0,
+          "guardrail": 49.8,
+          "color_cone": 78.6,
+          "bump": 81.44
+        }
+      }
+    },
+    "degradations": {
+      "clean": {
+        "mIoU": 71.53,
+        "mAcc": 79.35
+      },
+      "rgb_missing": {
+        "mIoU": 59.43,
+        "mAcc": 66.59
+      },
+      "thermal_missing": {
+        "mIoU": 66.77,
+        "mAcc": 75.9
+      },
+      "rgb_lowlight_noise_low": {
+        "mIoU": 68.37,
+        "mAcc": 75.34
+      },
+      "rgb_lowlight_noise_mid": {
+        "mIoU": 60.4,
+        "mAcc": 65.93
+      },
+      "rgb_lowlight_noise_high": {
+        "mIoU": 56.57,
+        "mAcc": 61.69
+      },
+      "thermal_noise_mid": {
+        "mIoU": 67.54,
+        "mAcc": 75.02
+      },
+      "thermal_noise_high": {
+        "mIoU": 64.33,
+        "mAcc": 71.39
+      },
+      "shift_4px": {
+        "mIoU": 70.51,
+        "mAcc": 78.54
+      },
+      "shift_8px": {
+        "mIoU": 68.7,
+        "mAcc": 77.13
+      },
+      "shift_12px": {
+        "mIoU": 66.93,
+        "mAcc": 75.62
+      },
+      "shift_16px": {
+        "mIoU": 65.23,
+        "mAcc": 74.17
+      },
+      "rgb_occ_10": {
+        "mIoU": 69.85,
+        "mAcc": 77.32
+      },
+      "rgb_occ_25": {
+        "mIoU": 66.02,
+        "mAcc": 73.12
+      },
+      "rgb_occ_40": {
+        "mIoU": 64.17,
+        "mAcc": 70.45
+      },
+      "thermal_occ_25": {
+        "mIoU": 67.59,
+        "mAcc": 74.13
+      },
+      "dual_occ_20": {
+        "mIoU": 63.02,
+        "mAcc": 69.12
+      }
+    },
+    "group_avgs": {
+      "missing_modality": 63.1,
+      "sensor_noise": 63.44,
+      "desync_shift": 67.84,
+      "occlusion": 66.13
+    },
+    "overall_robust_avg": 65.13,
+    "efficiency": {
+      "params_M": 49.22,
+      "GFLOPs": 128.29,
+      "latency_ms": 18.96,
+      "FPS": 52.7,
+      "peak_mem_MB": 1031.4
+    }
+  },
+  "rgafnet_no_aam": {
+    "display_name": "RGAFNet w/o AAM",
+    "category": "ablation",
+    "fusion_level": "Feature-Level (Ablation)",
+    "img_size": [
+      480,
+      640
+    ],
+    "clean": {
+      "overall": {
+        "mIoU": 75.86,
+        "mIoU_fg": 73.04,
+        "mAcc": 84.63,
+        "pixel_acc": 98.41,
+        "per_class_iou": {
+          "unlabelled": 98.43,
+          "car": 88.88,
+          "person": 74.48,
+          "bike": 69.91,
+          "curve": 61.6,
+          "car_stop": 68.87,
+          "guardrail": 76.16,
+          "color_cone": 67.98,
+          "bump": 76.41
+        },
+        "per_class_acc": {
+          "unlabelled": 99.26,
+          "car": 93.76,
+          "person": 87.25,
+          "bike": 81.71,
+          "curve": 73.79,
+          "car_stop": 78.32,
+          "guardrail": 82.98,
+          "color_cone": 78.59,
+          "bump": 86.0
+        }
+      },
+      "day": {
+        "mIoU": 77.57,
+        "mIoU_fg": 74.96,
+        "mAcc": 86.53,
+        "pixel_acc": 98.42,
+        "per_class_iou": {
+          "unlabelled": 98.46,
+          "car": 89.57,
+          "person": 73.31,
+          "bike": 73.0,
+          "curve": 63.57,
+          "car_stop": 68.93,
+          "guardrail": 83.49,
+          "color_cone": 70.93,
+          "bump": 76.87
+        },
+        "per_class_acc": {
+          "unlabelled": 99.22,
+          "car": 93.96,
+          "person": 86.58,
+          "bike": 88.64,
+          "curve": 77.99,
+          "car_stop": 78.25,
+          "guardrail": 89.51,
+          "color_cone": 79.41,
+          "bump": 85.23
+        }
+      },
+      "night": {
+        "mIoU": 73.97,
+        "mIoU_fg": 70.92,
+        "mAcc": 82.79,
+        "pixel_acc": 98.39,
+        "per_class_iou": {
+          "unlabelled": 98.41,
+          "car": 86.86,
+          "person": 75.73,
+          "bike": 67.87,
+          "curve": 59.82,
+          "car_stop": 68.84,
+          "guardrail": 65.66,
+          "color_cone": 66.9,
+          "bump": 75.67
+        },
+        "per_class_acc": {
+          "unlabelled": 99.3,
+          "car": 93.16,
+          "person": 87.95,
+          "bike": 77.41,
+          "curve": 70.16,
+          "car_stop": 78.36,
+          "guardrail": 73.23,
+          "color_cone": 78.28,
+          "bump": 87.28
+        }
+      }
+    },
+    "degradations": {
+      "clean": {
+        "mIoU": 75.86,
+        "mAcc": 84.63
+      },
+      "rgb_missing": {
+        "mIoU": 66.28,
+        "mAcc": 75.59
+      },
+      "thermal_missing": {
+        "mIoU": 71.91,
+        "mAcc": 81.22
+      },
+      "rgb_lowlight_noise_low": {
+        "mIoU": 74.42,
+        "mAcc": 83.37
+      },
+      "rgb_lowlight_noise_mid": {
+        "mIoU": 69.96,
+        "mAcc": 78.78
+      },
+      "rgb_lowlight_noise_high": {
+        "mIoU": 65.98,
+        "mAcc": 74.84
+      },
+      "thermal_noise_mid": {
+        "mIoU": 74.03,
+        "mAcc": 82.62
+      },
+      "thermal_noise_high": {
+        "mIoU": 72.24,
+        "mAcc": 81.24
+      },
+      "shift_4px": {
+        "mIoU": 74.68,
+        "mAcc": 83.77
+      },
+      "shift_8px": {
+        "mIoU": 72.85,
+        "mAcc": 82.38
+      },
+      "shift_12px": {
+        "mIoU": 71.26,
+        "mAcc": 81.14
+      },
+      "shift_16px": {
+        "mIoU": 69.97,
+        "mAcc": 80.16
+      },
+      "rgb_occ_10": {
+        "mIoU": 74.31,
+        "mAcc": 83.06
+      },
+      "rgb_occ_25": {
+        "mIoU": 72.58,
+        "mAcc": 81.37
+      },
+      "rgb_occ_40": {
+        "mIoU": 70.87,
+        "mAcc": 79.51
+      },
+      "thermal_occ_25": {
+        "mIoU": 74.12,
+        "mAcc": 82.69
+      },
+      "dual_occ_20": {
+        "mIoU": 69.7,
+        "mAcc": 78.26
+      }
+    },
+    "group_avgs": {
+      "missing_modality": 69.09,
+      "sensor_noise": 71.33,
+      "desync_shift": 72.19,
+      "occlusion": 72.32
+    },
+    "overall_robust_avg": 71.23,
+    "efficiency": {
+      "params_M": 49.53,
+      "GFLOPs": 128.11,
+      "latency_ms": 19.51,
+      "FPS": 51.3,
+      "peak_mem_MB": 1022.7
+    }
+  },
+  "rgafnet_no_moddrop": {
+    "display_name": "RGAFNet w/o ModDrop",
+    "category": "ablation",
+    "fusion_level": "Feature-Level (Ablation)",
+    "img_size": [
+      480,
+      640
+    ],
+    "clean": {
+      "overall": {
+        "mIoU": 74.77,
+        "mIoU_fg": 71.82,
+        "mAcc": 82.59,
+        "pixel_acc": 98.37,
+        "per_class_iou": {
+          "unlabelled": 98.39,
+          "car": 88.19,
+          "person": 74.34,
+          "bike": 69.07,
+          "curve": 59.73,
+          "car_stop": 69.87,
+          "guardrail": 70.91,
+          "color_cone": 66.63,
+          "bump": 75.81
+        },
+        "per_class_acc": {
+          "unlabelled": 99.34,
+          "car": 92.8,
+          "person": 84.85,
+          "bike": 80.1,
+          "curve": 70.02,
+          "car_stop": 78.3,
+          "guardrail": 77.48,
+          "color_cone": 76.37,
+          "bump": 84.01
+        }
+      },
+      "day": {
+        "mIoU": 77.46,
+        "mIoU_fg": 74.84,
+        "mAcc": 85.35,
+        "pixel_acc": 98.4,
+        "per_class_iou": {
+          "unlabelled": 98.42,
+          "car": 88.93,
+          "person": 73.18,
+          "bike": 73.4,
+          "curve": 63.99,
+          "car_stop": 69.63,
+          "guardrail": 82.8,
+          "color_cone": 70.02,
+          "bump": 76.79
+        },
+        "per_class_acc": {
+          "unlabelled": 99.34,
+          "car": 92.77,
+          "person": 83.85,
+          "bike": 88.12,
+          "curve": 74.81,
+          "car_stop": 77.84,
+          "guardrail": 89.93,
+          "color_cone": 77.95,
+          "bump": 83.58
+        }
+      },
+      "night": {
+        "mIoU": 71.7,
+        "mIoU_fg": 68.37,
+        "mAcc": 79.67,
+        "pixel_acc": 98.33,
+        "per_class_iou": {
+          "unlabelled": 98.35,
+          "car": 86.07,
+          "person": 75.56,
+          "bike": 66.23,
+          "curve": 56.06,
+          "car_stop": 69.98,
+          "guardrail": 53.43,
+          "color_cone": 65.38,
+          "bump": 74.26
+        },
+        "per_class_acc": {
+          "unlabelled": 99.34,
+          "car": 92.9,
+          "person": 85.9,
+          "bike": 75.12,
+          "curve": 65.89,
+          "car_stop": 78.51,
+          "guardrail": 58.89,
+          "color_cone": 75.77,
+          "bump": 84.72
+        }
+      }
+    },
+    "degradations": {
+      "clean": {
+        "mIoU": 74.77,
+        "mAcc": 82.59
+      },
+      "rgb_missing": {
+        "mIoU": 30.93,
+        "mAcc": 32.21
+      },
+      "thermal_missing": {
+        "mIoU": 33.29,
+        "mAcc": 34.58
+      },
+      "rgb_lowlight_noise_low": {
+        "mIoU": 61.36,
+        "mAcc": 66.29
+      },
+      "rgb_lowlight_noise_mid": {
+        "mIoU": 48.66,
+        "mAcc": 52.09
+      },
+      "rgb_lowlight_noise_high": {
+        "mIoU": 44.32,
+        "mAcc": 47.41
+      },
+      "thermal_noise_mid": {
+        "mIoU": 50.85,
+        "mAcc": 52.89
+      },
+      "thermal_noise_high": {
+        "mIoU": 47.42,
+        "mAcc": 49.41
+      },
+      "shift_4px": {
+        "mIoU": 73.27,
+        "mAcc": 81.64
+      },
+      "shift_8px": {
+        "mIoU": 71.0,
+        "mAcc": 79.87
+      },
+      "shift_12px": {
+        "mIoU": 68.78,
+        "mAcc": 78.13
+      },
+      "shift_16px": {
+        "mIoU": 66.78,
+        "mAcc": 76.34
+      },
+      "rgb_occ_10": {
+        "mIoU": 72.06,
+        "mAcc": 79.15
+      },
+      "rgb_occ_25": {
+        "mIoU": 65.42,
+        "mAcc": 71.15
+      },
+      "rgb_occ_40": {
+        "mIoU": 61.27,
+        "mAcc": 65.8
+      },
+      "thermal_occ_25": {
+        "mIoU": 68.47,
+        "mAcc": 74.47
+      },
+      "dual_occ_20": {
+        "mIoU": 59.49,
+        "mAcc": 63.53
+      }
+    },
+    "group_avgs": {
+      "missing_modality": 32.11,
+      "sensor_noise": 50.52,
+      "desync_shift": 69.96,
+      "occlusion": 65.34
+    },
+    "overall_robust_avg": 54.48,
+    "efficiency": {
+      "params_M": 53.59,
+      "GFLOPs": 135.6,
+      "latency_ms": 25.13,
+      "FPS": 39.8,
+      "peak_mem_MB": 1097.3
+    }
+  }
+}

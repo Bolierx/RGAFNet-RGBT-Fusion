@@ -1,0 +1,11 @@
+model,display_name,fusion_level,overall_mIoU,robust_mean,params_M,GFLOPs,latency_ms,FPS,peak_mem_MB
+rgb_only,RGB-Only (ResNet-34),None (RGB),67.63,49.27,22.59,75.66,6.12,163.4,544.4
+thermal_only,Thermal-Only (ResNet-34),None (Thermal),66.58,49.81,22.58,74.7,6.25,160.1,536.8
+early_fusion,Early-Fusion (4ch Concat),Data-Level,71.5,51.0,22.59,76.14,6.22,160.7,548.9
+late_fusion,Late-Fusion (Logits Avg),Decision-Level,58.5,42.77,45.17,150.36,12.39,80.7,936.7
+mfnet,MFNet (IROS 2017),Feature-Level (Lite),62.54,36.7,0.53,7.66,4.57,219.1,156.6
+rtfnet,RTFNet (RA-L 2019),Feature-Level (Add),72.21,48.35,43.87,119.55,12.3,81.3,922.2
+rgafnet,RGAFNet (Ours),Feature-Level (RGM+AAM),73.72,68.92,53.59,135.6,24.72,40.5,1095.7
+rgafnet_no_rgm,RGAFNet w/o RGM,Feature-Level (Ablation),71.53,65.13,49.22,128.29,18.96,52.7,1031.4
+rgafnet_no_aam,RGAFNet w/o AAM,Feature-Level (Ablation),75.86,71.23,49.53,128.11,19.51,51.3,1022.7
+rgafnet_no_moddrop,RGAFNet w/o ModDrop,Feature-Level (Ablation),74.77,54.48,53.59,135.6,25.13,39.8,1097.3

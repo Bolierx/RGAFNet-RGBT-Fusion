@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.DS_Store
+.smoke_test_tmp/
+data/
+checkpoints/
+logs/
+demo_outputs/
+*.tar.gz
+*.zip
+*.pth
